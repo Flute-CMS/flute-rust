@@ -1,0 +1,8 @@
+# local build output of the checks
+tests/bin/
+tests/obj/
+tests/Core.g.cs
+
+# never commit a live config: it holds the server token
+FluteRustConnect.json
+.DS_Store
